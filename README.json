@@ -16,10 +16,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T15:43:44Z",
-            "open_issues": 1025,
+            "open_issues": 1031,
             "owner": "mem0ai",
             "repo": "mem0",
-            "stars": 69585,
+            "stars": 69629,
             "topics": [
               "agentic-memory",
               "agentic-memory-system",
@@ -55,7 +55,7 @@
             "open_issues": 586,
             "owner": "getzep",
             "repo": "graphiti",
-            "stars": 33169,
+            "stars": 33182,
             "topics": [
               "agents",
               "graph",
@@ -81,7 +81,7 @@
             "open_issues": 1,
             "owner": "letta-ai",
             "repo": "letta",
-            "stars": 25573,
+            "stars": 25582,
             "topics": [
               "ai",
               "ai-agents",
@@ -104,10 +104,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-16T08:58:28Z",
-            "open_issues": 85,
+            "open_issues": 87,
             "owner": "langchain-ai",
             "repo": "langmem",
-            "stars": 1793,
+            "stars": 1794,
             "topics": []
           },
           "first_seen": "2026-10-06T10:17:03.473Z"
@@ -124,11 +124,11 @@
             "id": 1147094660,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-28T17:00:23Z",
-            "open_issues": 863,
+            "last_commit": "2026-11-29T16:29:08Z",
+            "open_issues": 872,
             "owner": "HKUDS",
             "repo": "nanobot",
-            "stars": 50410,
+            "stars": 50439,
             "topics": [
               "agent-framework",
               "ai-agent",
@@ -166,11 +166,11 @@
             "id": 1103012935,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T17:27:52Z",
-            "open_issues": 9419,
+            "last_commit": "2026-11-29T17:39:13Z",
+            "open_issues": 9562,
             "owner": "openclaw",
             "repo": "openclaw",
-            "stars": 395370,
+            "stars": 395428,
             "topics": [
               "ai",
               "assistant",
@@ -228,7 +228,7 @@
                 "open_issues": 1,
                 "owner": "ljang0",
                 "repo": "iOSWorld",
-                "stars": 22,
+                "stars": 21,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:48:52.379Z"
@@ -257,7 +257,7 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-07-24T07:40:38Z",
-            "open_issues": 11,
+            "open_issues": 12,
             "owner": "aiming-lab",
             "repo": "SimpleMem",
             "stars": 3883,
@@ -398,7 +398,7 @@
                 "open_issues": 0,
                 "owner": "MiG-NJU",
                 "repo": "PersonaVLM",
-                "stars": 131,
+                "stars": 132,
                 "topics": [
                   "agent",
                   "large-language-model",
@@ -573,7 +573,7 @@
                 "open_issues": 5,
                 "owner": "WisconsinAIVision",
                 "repo": "YoLLaVA",
-                "stars": 126,
+                "stars": 127,
                 "topics": [
                   "llava",
                   "llm",
@@ -757,7 +757,7 @@
                 "open_issues": 1,
                 "owner": "ljang0",
                 "repo": "iOSWorld",
-                "stars": 22,
+                "stars": 21,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:48:52.379Z"
@@ -901,7 +901,7 @@
                 "open_issues": 5,
                 "owner": "WisconsinAIVision",
                 "repo": "YoLLaVA",
-                "stars": 126,
+                "stars": 127,
                 "topics": [
                   "llava",
                   "llm",
@@ -964,8 +964,8 @@
             "id": 1086124473,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-25T10:35:37Z",
-            "open_issues": 8,
+            "last_commit": "2026-11-29T16:47:04Z",
+            "open_issues": 0,
             "owner": "TeleAI-UAGI",
             "repo": "Awesome-Agent-Memory",
             "stars": 741,
@@ -1030,7 +1030,7 @@
             "open_issues": 0,
             "owner": "liyongqi2002",
             "repo": "Awesome-Personalized-Alignment",
-            "stars": 81,
+            "stars": 82,
             "topics": []
           },
           "first_seen": "2026-10-06T10:17:03.473Z"
@@ -1047,8 +1047,8 @@
             "id": 1259934942,
             "language": null,
             "license": null,
-            "last_commit": "2026-11-28T16:17:40Z",
-            "open_issues": 2,
+            "last_commit": "2026-11-29T14:31:17Z",
+            "open_issues": 1,
             "owner": "Clare-Nie",
             "repo": "Memory-for-Continual-and-Experiential-Intelligence",
             "stars": 22,
@@ -1072,7 +1072,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:28:24.152Z",
+    "last_updated": "2026-11-29T17:39:44.436Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Awesome Personalized Large Multimodal Models resources",
